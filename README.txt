@@ -1,5 +1,4 @@
 Тайга 4×4 · 0.1.0 beta
-Распакуйте архив. Интернет для игры не требуется.
 
 Windows 10/11 x64
 Запустите Taiga.exe. Требуются Microsoft Edge и .NET Framework 4.x.
